@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://local-business-guides.github.io/ascend-plumbing-san-diego-ca/sitemap.xml
