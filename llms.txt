@@ -26,6 +26,9 @@
 - [Water Heater Repair Near Me San Diego](https://local-business-guides.github.io/ascend-plumbing-san-diego-ca/water-heater-repair-near-me-san-diego/): Need water heater repair near me San Diego? Get help diagnosing hot water trouble in San Diego and discuss repair options. Call Ascend Plumbing.
 - [Drain Cleaning Near Me San Diego](https://local-business-guides.github.io/ascend-plumbing-san-diego-ca/drain-cleaning-near-me-san-diego/): Need drain cleaning near me San Diego? Get help clearing stubborn clogs and learn what may be causing them. Call Ascend Plumbing in San Diego.
 
+## Newsroom
+- [San Diego Residents Can Read or Hear Ascend Plumbing's New Local Guide](https://local-business-guides.github.io/ascend-plumbing-san-diego-ca/news/2026-12-08-san-diego-residents-can-read-or-hear-ascend/): Ascend Plumbing published a local plumbing guide this week, along with a podcast episode and a SoundCloud audio version. (2026-12-08)
+
 ## Pages
 - [Plumber in San Diego, California](https://local-business-guides.github.io/ascend-plumbing-san-diego-ca/): Get plumbing and HVAC help for your home or business from a local team serving San Diego. Call +1858-800-1141.
 - [About Ascend Plumbing in San Diego](https://local-business-guides.github.io/ascend-plumbing-san-diego-ca/about/): About Ascend Plumbing - San Diego CA, San Diego.
@@ -33,4 +36,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/ascend-plumbing-san-diego-ca/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/ascend-plumbing-san-diego-ca/news/rss.xml)
 - [Main resource site](https://ascend-plumbing-san-diego-ca.localwebsites.chatgpt.site)
